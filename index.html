@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Letter Across the Ocean</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars" id="stars"></div>
+
+    <div class="moon"></div>
+
+    <section class="welcome" id="welcome">
+
+        <p class="small-text">7 December · A little something for you</p>
+
+        <h1>To Someone Special 🌙</h1>
+
+        <p class="subtitle">
+            Some words deserve more than an ordinary message.
+        </p>
+
+        <div class="envelope" id="envelope" onclick="openLetter()">
+            <div class="envelope-back"></div>
+            <div class="letter-inside">♡</div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front"></div>
+            <div class="heart">♥</div>
+        </div>
+
+        <p class="instruction">Tap the envelope to open your letter</p>
+
+    </section>
+
+    <section class="letter-section hidden" id="letterSection">
+
+        <div class="paper">
+
+            <p class="date">December 7, 2026</p>
+
+            <h2>To My Weirdoo, ♡</h2>
+
+            <div id="letterText"></div>
+
+            <p class="signature">
+                With lots of warmth,<br>
+                Your bavlattt ♡
+            </p>
+
+        </div>
+
+        <button onclick="showMemories()">
+            A few things I want you to know →
+        </button>
+
+    </section>
+
+    <section class="memories hidden" id="memories">
+
+        <h2>Little Things I Admire About You</h2>
+        <p>Some things deserve to be said more often.</p>
+
+        <div class="memory-grid">
+
+            <div class="memory-card" onclick="reveal(this)">
+                <span>01</span>
+                <h3>Your Kindness</h3>
+                <p class="hidden-message">
+                    The way you treat people with kindness
+                    says so much about who you are ♡
+                </p>
+                <small>Tap to reveal ♡</small>
+            </div>
+
+            <div class="memory-card" onclick="reveal(this)">
+                <span>02</span>
+                <h3>Your Patience</h3>
+                <p class="hidden-message">
+                    Thank you for understanding, listening
+                    and giving things time ♡
+                </p>
+                <small>Tap to reveal ♡</small>
+            </div>
+
+            <div class="memory-card" onclick="reveal(this)">
+                <span>03</span>
+                <h3>Your Dreams</h3>
+                <p class="hidden-message">
+                    I hope you explore the world,
+                    learn new things and make yourself proud ♡
+                </p>
+                <small>Tap to reveal ♡</small>
+            </div>
+
+            <div class="memory-card" onclick="reveal(this)">
+                <span>04</span>
+                <h3>The Little Things</h3>
+                <p class="hidden-message">
+                    माझ्या समोर तुझ्या आतल्या लहान मुलाला जगू दे! 
+                    तुझं childish वागणं मला प्रचंड आवडतं ♡
+                </p>
+                <small>Tap to reveal ♡</small>
+            </div>
+
+        </div>
+
+        <button onclick="showOpenWhen()">
+            Some notes for different days →
+        </button>
+
+    </section>
+
+    <section class="open-when hidden" id="openWhen">
+
+        <h2>Open When... 💌</h2>
+        <p>For the days when you need a little reminder.</p>
+
+        <div class="notes">
+
+            <button onclick="showNote('miss')">
+                🌊 When you miss home
+            </button>
+
+            <button onclick="showNote('low')">
+                🌙 When you have a difficult day
+            </button>
+
+            <button onclick="showNote('happy')">
+                ⭐ When something good happens
+            </button>
+
+            <button onclick="showNote('dream')">
+                ✨ When you need motivation
+            </button>
+
+        </div>
+
+        <div class="note-display hidden" id="noteDisplay">
+            <p id="noteText"></p>
+        </div>
+
+        <button onclick="showSurprise()">
+            One last thing... ♡
+        </button>
+
+    </section>
+
+    <section class="surprise hidden" id="surprise">
+
+        <div class="final-heart">♡</div>
+
+        <h1>One Last Thing...</h1>
+
+        <p>
+            No matter how far life takes you,
+            I hope you never stop exploring,
+            dreaming and becoming the person
+            you want to be.
+        </p>
+
+        <p class="marathi">
+            अंतर कितीही असलं तरी,
+            तुझं स्वप्न पूर्ण करण्यासाठी
+            माझी साथ नक्कीच असेल. ❤️
+        </p>
+
+        <h2>Keep shining. Always My Idiott. 🌙</h2>
+
+        <p class="footer">Made with care, just for you.</p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
